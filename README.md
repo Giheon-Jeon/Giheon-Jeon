@@ -5,9 +5,50 @@
   <a href="https://www.instagram.com/im._.gyeon"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"></a>
 </p>
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=github,git,aws,docker,kubernetes,java,python,c,js,ts,react,nextjs,fastapi,nginx,githubactions&theme=light" alt="Tech Stack"/>
-</p>
+<table align="center">
+<tr>
+<td align="right"><img src="https://img.shields.io/badge/Language-343A40?style=for-the-badge"/></td>
+<td>
+  <img src="https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=openjdk&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black"/>
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white"/>
+</td>
+</tr>
+<tr>
+<td align="right"><img src="https://img.shields.io/badge/Frontend-343A40?style=for-the-badge"/></td>
+<td>
+  <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black"/>
+  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white"/>
+</td>
+</tr>
+<tr>
+<td align="right"><img src="https://img.shields.io/badge/Backend-343A40?style=for-the-badge"/></td>
+<td>
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white"/>
+</td>
+</tr>
+<tr>
+<td align="right"><img src="https://img.shields.io/badge/Infra-343A40?style=for-the-badge"/></td>
+<td>
+  <img src="https://img.shields.io/badge/AWS-FF9900?style=for-the-badge&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white"/>
+</td>
+</tr>
+<tr>
+<td align="right"><img src="https://img.shields.io/badge/Tools-343A40?style=for-the-badge"/></td>
+<td>
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white"/>
+</td>
+</tr>
+</table>
 
 <br/>
 
