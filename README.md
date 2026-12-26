@@ -23,7 +23,6 @@
   <img src="https://img.shields.io/badge/Python-1F2328?style=for-the-badge&logo=python&logoColor=4B8BBE"/>
   <img src="https://img.shields.io/badge/TypeScript-1F2328?style=for-the-badge&logo=typescript&logoColor=4C9AE8"/>
   <img src="https://img.shields.io/badge/JavaScript-1F2328?style=for-the-badge&logo=javascript&logoColor=F7DF1E"/>
-  <img src="https://img.shields.io/badge/SQL-1F2328?style=for-the-badge&logo=postgresql&logoColor=4FA3DF"/>
   <img src="https://img.shields.io/badge/C-1F2328?style=for-the-badge&logo=c&logoColor=A8B9CC"/>
 </p>
 
@@ -40,8 +39,14 @@
   <img src="https://img.shields.io/badge/FastAPI-1F2328?style=for-the-badge&logo=fastapi&logoColor=2EC4B6"/>
   <img src="https://img.shields.io/badge/Django%20REST-1F2328?style=for-the-badge&logo=django&logoColor=44B78B"/>
   <img src="https://img.shields.io/badge/PostgreSQL-1F2328?style=for-the-badge&logo=postgresql&logoColor=4FA3DF"/>
-  <img src="https://img.shields.io/badge/Supabase-1F2328?style=for-the-badge&logo=supabase&logoColor=3FCF8E"/>
   <img src="https://img.shields.io/badge/Redis-1F2328?style=for-the-badge&logo=redis&logoColor=FF6B5E"/>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Cloud-6DB33F?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/AWS-1F2328?style=for-the-badge&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Vercel-1F2328?style=for-the-badge&logo=vercel&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Supabase-1F2328?style=for-the-badge&logo=supabase&logoColor=3FCF8E"/>
 </p>
 
 <p align="center">
@@ -49,9 +54,7 @@
   <img src="https://img.shields.io/badge/Docker-1F2328?style=for-the-badge&logo=docker&logoColor=4AA8F0"/>
   <img src="https://img.shields.io/badge/Kubernetes-1F2328?style=for-the-badge&logo=kubernetes&logoColor=6C9BFF"/>
   <img src="https://img.shields.io/badge/Nginx-1F2328?style=for-the-badge&logo=nginx&logoColor=3FBF5F"/>
-  <img src="https://img.shields.io/badge/GitHub%20Actions-1F2328?style=for-the-badge&logo=githubactions&logoColor=58A6FF"/>
-  <img src="https://img.shields.io/badge/Vercel-1F2328?style=for-the-badge&logo=vercel&logoColor=white"/>
-  <img src="https://img.shields.io/badge/AWS-1F2328?style=for-the-badge&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Actions-1F2328?style=for-the-badge&logo=githubactions&logoColor=58A6FF"/>
 </p>
 
 <p align="center">
@@ -59,7 +62,6 @@
   <img src="https://img.shields.io/badge/Semgrep-1F2328?style=for-the-badge&logoColor=white"/>
   <img src="https://img.shields.io/badge/Trivy-1F2328?style=for-the-badge&logo=trivy&logoColor=6E8FFF"/>
   <img src="https://img.shields.io/badge/CodeQL-1F2328?style=for-the-badge&logo=github&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Bandit-1F2328?style=for-the-badge&logoColor=white"/>
 </p>
 
 <br/>
