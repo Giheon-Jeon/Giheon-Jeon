@@ -1,6 +1,15 @@
 <h1 align="center">전기헌</h1>
 
 <p align="center">
+  <img src="https://img.shields.io/badge/Cloud%20%C2%B7%20Network%20Operations-6DB33F?style=for-the-badge&logoColor=white"/>
+</p>
+
+<p align="center">
+  <b>서비스가 멈추지 않도록, 네트워크와 클라우드 인프라를 운영합니다.</b><br/>
+  <sub>컨테이너 · CI/CD · 모니터링으로 흐름이 끊기지 않는 환경을 만듭니다.</sub>
+</p>
+
+<p align="center">
   <a href="mailto:jgh030814@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"></a>
   <a href="https://www.instagram.com/im._.gyeon"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"></a>
 </p>
