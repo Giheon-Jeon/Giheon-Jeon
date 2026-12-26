@@ -5,6 +5,10 @@
   <a href="https://www.instagram.com/im._.gyeon"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"></a>
 </p>
 
+<br/>
+
+<h3 align="center">🛠️ Tech Stack</h3>
+
 <table align="center">
 <tr>
 <td align="right"><img src="https://img.shields.io/badge/Language-343A40?style=for-the-badge"/></td>
