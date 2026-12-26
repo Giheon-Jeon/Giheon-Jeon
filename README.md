@@ -65,11 +65,12 @@ MJSEC 주최 CTF 대회 웹 플랫폼
 **[틈(Teum)](https://github.com/mjufinder)**
 
 에브리타임 시간표로 팀원 전원의 공강을 계산해 회의 시간을 추천하는 일정 조율 웹 서비스
-(팀프로젝트1 · 진행 중)
+(팀프로젝트1)
 
 시간표 입·출력(CSV · 비트 변환기)과 성능 검증 담당
+([서비스 바로가기](https://mju-teum.kro.kr/))
 
-**Frontend** `Next.js` `React`<br>
+**Frontend** `TypeScript` `Next.js` `React` `Tailwind CSS`<br>
 **Backend** `Python` `FastAPI` `Supabase`
 
 </td>
