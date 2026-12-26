@@ -49,16 +49,6 @@
 </td>
 </tr>
 <tr>
-<td align="right"><img src="https://img.shields.io/badge/Data%20%C2%B7%20AI-343A40?style=for-the-badge"/></td>
-<td>
-  <img src="https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
-  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white"/>
-  <img src="https://img.shields.io/badge/XGBoost-337AB7?style=for-the-badge&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white"/>
-</td>
-</tr>
-<tr>
 <td align="right"><img src="https://img.shields.io/badge/DevOps-343A40?style=for-the-badge"/></td>
 <td>
   <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
